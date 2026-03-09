@@ -1,0 +1,5 @@
+$env:PYTHONPATH="src"
+$env:OLLAMA_BASE_URL="http://127.0.0.1:11434"
+$env:OLLAMA_MODEL="llama3.2:3b"
+$env:OLLAMA_TIMEOUT_SECONDS="8"
+Write-Output "Environment variables set for current PowerShell session."
